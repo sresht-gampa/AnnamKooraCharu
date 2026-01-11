@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annam, Koora, Charu</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --saffron: #d97706;
+      --earth-brown: #4b2e1e;
+      --leaf-green: #2f5d3a;
+      --cream: #faf7f2;
+      --muted-gold: #c2a14d;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom, #fffaf3, #f4efe8);
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+      ),
+      url("https://images.unsplash.com/photo-1601050690597-df0568f70950") center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 3.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 5rem 10%;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      color: var(--earth-brown);
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 3rem;
+      color: #555;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about {
+      background: var(--cream);
+      border-radius: 12px;
+      padding: 3rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    /* ---------- MENU ---------- */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .menu-item {
+      background: white;
+      padding: 2rem;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    .menu-item h3 {
+      color: var(--leaf-green);
+      margin-bottom: 0.5rem;
+      font-family: "Playfair Display", serif;
+    }
+
+    /* ---------- CHEF ---------- */
+    .chef {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .chef img {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    /* ---------- GALLERY ---------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 16px;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--earth-brown);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    footer span {
+      color: var(--muted-gold);
+    }
+
+    @media (max-width: 768px) {
+      .chef {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>Annam, Koora, Charu</h1>
+      <p>Pure. Authentic. South Indian Home-Style Dining.</p>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <h2 class="section-title">Our Philosophy</h2>
+    <p class="section-subtitle">
+      A celebration of simplicity, tradition, and premium quality.
+    </p>
+
+    <div class="about">
+      <p>
+        <strong>Annam, Koora, Charu</strong> is inspired by the timeless meals
+        served in South Indian homes. We believe true luxury lies not in excess,
+        but in balance, authenticity, and care.
+      </p>
+      <br />
+      <p>
+        Every meal follows a constant menu — thoughtfully curated, slow-cooked,
+        and served with respect to tradition. No distractions, no choices.
+        Just food that nourishes the body and comforts the soul.
+      </p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section>
+    <h2 class="section-title">The Constant Meal</h2>
+    <p class="section-subtitle">
+      Served fresh every day · No variations · Always complete
+    </p>
+
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Annam</h3>
+        <p>Steamed rice, cooked to soft perfection.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Chapati (2)</h3>
+        <p>Hand-rolled, soft, and lightly roasted.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Koora</h3>
+        <p>Seasonal vegetable curry with traditional spices.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Charu</h3>
+        <p>Slow-simmered rasam with tamarind and pepper.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Fry & Papad</h3>
+        <p>Crisp textures to balance the meal.</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Curd & Dessert</h3>
+        <p>Cooling curd and a light traditional sweet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEF -->
+  <section>
+    <h2 class="section-title">The Hands Behind the Food</h2>
+
+    <div class="chef">
+      <img src="https://images.unsplash.com/photo-1547573854-74d2a71d0826" alt="Chef" />
+      <div>
+        <p>
+          Our chefs are trained in traditional home-style cooking, following
+          techniques passed down through generations.
+        </p>
+        <br />
+        <p>
+          No shortcuts. No artificial flavors. Every dish is prepared with
+          patience, seasonal ingredients, and respect for authenticity.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <h2 class="section-title">Ambience</h2>
+    <p class="section-subtitle">
+      Premium interiors inspired by heritage and calm elegance
+    </p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" />
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814" />
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" />
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 <span>Annam, Koora, Charu</span> · Pure Vegetarian · Premium Dining
+    </p>
+  </footer>
+
+</body>
+</html>
